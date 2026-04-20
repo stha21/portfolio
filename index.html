@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahal Shrestha | Data & AI Explorer</title>
+    <meta name="description" content="Portfolio of Sahal Shrestha, a Data and Analytics professional specialized in Azure Cloud, Data Engineering, and Agentic AI.">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Background Canvas for Interactive Nodes -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-logo" style="font-weight: 700; color: var(--primary); font-size: 1.5rem; text-transform: uppercase; letter-spacing: 2px;">Sahal Shrestha</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="reveal" style="color: var(--accent); font-weight: 600; letter-spacing: 2px;">HELLO, I'M</p>
+            <h1 class="reveal">Sahal Shrestha</h1>
+            <p class="reveal" style="max-width: 600px;">Data & Analytics Professional specializing in Azure Cloud, Data Engineering, and the future of Agentic AI.</p>
+            <div class="hero-btns reveal">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="https://linkedin.com/in/sahal-shrestha" target="_blank" class="btn" style="color: var(--text-main); border: 1px solid var(--glass-border); margin-left: 1rem;">LinkedIn</a>
+            </div>
+        </div>
+        <div class="hero-image reveal">
+            <!-- Embedding your profile picture -->
+            <img src="pic.png" alt="Sahal Shrestha">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 2rem;">Solving Problems <span style="color: var(--primary);">Through Data</span></h2>
+            <div class="glass-card reveal">
+                <p>I combine technical depth in SQL with hands-on cloud expertise. My strength lies in working with data at every stage: writing efficient queries, managing cloud-based pipelines, and turning raw data into meaningful insights.</p>
+                <br>
+                <p>While I've earned multiple Microsoft Azure certifications, my core passion is understanding data structure, optimizing access, and making it actionable. I'm also exploring emerging trends in <strong>Agentic AI</strong> to shape the future of data automation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certs -->
+    <section id="experience">
+        <div class="container">
+            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 3rem;">Education & <span style="color: var(--primary);">Certifications</span></h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <!-- Education -->
+                <div class="glass-card reveal">
+                    <h3 style="color: var(--accent); margin-bottom: 1rem;">Education</h3>
+                    <div style="margin-bottom: 1rem;">
+                        <p style="font-weight: 600;">B.Tech Computer Engineering</p>
+                        <p style="color: var(--text-dim);">Delhi Technological University</p>
+                        <p style="color: var(--primary); font-weight: 700;">CGPA: 9.17</p>
+                    </div>
+                </div>
+                <!-- Certs -->
+                <div class="glass-card reveal">
+                    <h3 style="color: var(--accent); margin-bottom: 1rem;">Top Certifications</h3>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
+                        <li>• DP-203: Azure Data Engineer Associate</li>
+                        <li>• DP-600: Fabric Analytics Engineer Associate</li>
+                        <li>• AZ-900: Azure Fundamentals</li>
+                        <li>• DP-900: Azure Data Fundamentals</li>
+                        <li>• Foundry & AIP Builder Foundations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 3rem;">Technical <span style="color: var(--primary);">Capabilities</span></h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+                <div class="glass-card reveal">
+                    <h3>AI & Agentic AI</h3>
+                    <div class="tags">
+                        <span class="tag">LangChain</span>
+                        <span class="tag">LangGraph</span>
+                        <span class="tag">LangStudio</span>
+                        <span class="tag">n8n</span>
+                        <span class="tag">RAG Architecture</span>
+                    </div>
+                </div>
+                <div class="glass-card reveal">
+                    <h3>Cloud & Data Eng</h3>
+                    <div class="tags">
+                        <span class="tag">Azure Data Factory</span>
+                        <span class="tag">Azure SQL</span>
+                        <span class="tag">Synapse</span>
+                        <span class="tag">Databricks</span>
+                        <span class="tag">PySpark</span>
+                        <span class="tag">Palantir Foundry</span>
+                    </div>
+                </div>
+                <div class="glass-card reveal">
+                    <h3>Languages & BI</h3>
+                    <div class="tags">
+                        <span class="tag">SQL</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">C++</span>
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">Power BI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 3rem;">Top <span style="color: var(--primary);">Projects</span></h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;">
+                <!-- Project 1 -->
+                <div class="glass-card reveal">
+                    <div style="height: 10px; background: var(--primary); margin-bottom: 1.5rem; border-radius: 5px;"></div>
+                    <h3>RAG Engine</h3>
+                    <p style="color: var(--text-dim); margin: 1rem 0;">Built a document Q&A system using LangChain and RAG architecture. Implemented vector embeddings (Chroma) for semantic search across PDFs.</p>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">LangChain</span>
+                        <span class="tag">ChromaDB</span>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="glass-card reveal">
+                    <div style="height: 10px; background: var(--secondary); margin-bottom: 1.5rem; border-radius: 5px;"></div>
+                    <h3>Intelligent Chatbots</h3>
+                    <p style="color: var(--text-dim); margin: 1rem 0;">Development of context-aware LLM agents for automated workflows and data interaction.</p>
+                    <div class="tags">
+                        <span class="tag">Agentic AI</span>
+                        <span class="tag">LLMs</span>
+                        <span class="tag">API</span>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="glass-card reveal">
+                    <div style="height: 10px; background: #10b981; margin-bottom: 1.5rem; border-radius: 5px;"></div>
+                    <h3><a href="https://github.com/stha21/mern-state" target="_blank" style="color: inherit; text-decoration: none;">Real Estate App (MERN)</a></h3>
+                    <p style="color: var(--text-dim); margin: 1rem 0;">A full-stack real estate application built using the MERN stack with modern Tailwind CSS styling.</p>
+                    <div class="tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Tailwind</span>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="glass-card reveal">
+                    <div style="height: 10px; background: #f59e0b; margin-bottom: 1.5rem; border-radius: 5px;"></div>
+                    <h3><a href="https://github.com/stha21/FastAPI" target="_blank" style="color: inherit; text-decoration: none;">FastAPI Backend</a></h3>
+                    <p style="color: var(--text-dim); margin: 1rem 0;">High-performance API backend built with Python and FastAPI for fast data routing and interactions.</p>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">Backend API</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container" style="text-align: center;">
+            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 2rem;">Get In <span style="color: var(--primary);">Touch</span></h2>
+            <div class="glass-card reveal" style="max-width: 600px; margin: 0 auto;">
+                <p style="margin-bottom: 2rem;">I'm always open to discussing data engineering projects, AI collaborations, or opportunities in the cloud space.</p>
+                <div style="display: flex; justify-content: center; gap: 1.5rem;">
+                    <a href="https://linkedin.com/in/sahal-shrestha" target="_blank" class="btn btn-primary">LinkedIn</a>
+                    <a href="https://github.com/stha21" target="_blank" class="btn" style="border: 1px solid var(--glass-border); color: white;">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 2rem; text-align: center; color: var(--text-dim); border-top: 1px solid var(--glass-border);">
+        <p>&copy; 2026 Sahal Shrestha. Built with 💙 and AI.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
